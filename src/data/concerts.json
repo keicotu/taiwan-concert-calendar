@@ -138,74 +138,6 @@
     "description": "MNA 牛耳藝術官方主辦頂尖音樂盛事 — &quot;𝘼𝙩𝙩𝙖𝙘𝙠 𝙤𝙣 𝙏𝙞𝙩𝙖𝙣&quot; -𝘽𝙚𝙮𝙤𝙣𝙙 𝙩𝙝𝙚 𝙒𝙖𝙡𝙡𝙨 𝙒𝙤𝙧𝙡𝙙 𝙏𝙤𝙪𝙧-，更多巡演場次與節目細節請參閱官方詳情。"
   },
   {
-    "id": "opentix-2028634382323146752",
-    "title": "魔幻樂章-銅管村嘉年華",
-    "organizer": "金喇叭銅管樂團",
-    "source": "opentix",
-    "performers": [
-      "親子音樂會",
-      "銅管",
-      "金喇叭"
-    ],
-    "category": "室內樂",
-    "dates": [
-      {
-        "datetime": "2026-11-28T06:30:00+00:00",
-        "venue": "桃園展演中心展演廳",
-        "city": "桃園",
-        "status": "on_sale"
-      },
-      {
-        "datetime": "2026-12-19T06:30:00+00:00",
-        "venue": "嘉義縣表演藝術中心演藝廳",
-        "city": "嘉義",
-        "status": "on_sale"
-      }
-    ],
-    "posterUrl": "https://s3.resource.opentix.life/upload/program/1787904781557raA1j1l4go.png",
-    "ticketUrl": "https://www.opentix.life/event/2028634382323146752",
-    "priceRange": "NT$ 300 - 1,200",
-    "aiSummary": "⭐️ 金喇叭銅管樂團 精選呈獻",
-    "description": "魔幻樂章-銅管村嘉年華"
-  },
-  {
-    "id": "opentix-2032303556119486465",
-    "title": "《聲動漫:ACG音樂祭》",
-    "organizer": "聲動室內樂團",
-    "source": "opentix",
-    "performers": [
-      "動漫",
-      "ACG",
-      "航海王"
-    ],
-    "category": "室內樂",
-    "dates": [
-      {
-        "datetime": "2026-11-28T11:30:00+00:00",
-        "venue": "臺中市中山堂",
-        "city": "台中",
-        "status": "on_sale"
-      },
-      {
-        "datetime": "2026-12-12T11:30:00+00:00",
-        "venue": "文山劇場",
-        "city": "台北",
-        "status": "on_sale"
-      },
-      {
-        "datetime": "2026-12-26T11:00:00+00:00",
-        "venue": "高雄市文化中心至善廳",
-        "city": "高雄",
-        "status": "on_sale"
-      }
-    ],
-    "posterUrl": "https://s3.resource.opentix.life/upload/program/1773373817347qVFMATLJ3L.png",
-    "ticketUrl": "https://www.opentix.life/event/2032303556119486465",
-    "priceRange": "NT$ 600 - 1,200",
-    "aiSummary": "✨ Anisonic Anime: ACG Music Festival",
-    "description": "《聲動漫:ACG音樂祭》"
-  },
-  {
     "id": "opentix-2043639453032493057",
     "title": "聽聽 彈談XX～至尊巴赫「舞韻」",
     "organizer": "含光藝術工作室",
@@ -397,6 +329,37 @@
     "description": "《聲之響宴:宮崎駿動畫音樂會》"
   },
   {
+    "id": "opentix-2032303556119486465",
+    "title": "《聲動漫:ACG音樂祭》",
+    "organizer": "聲動室內樂團",
+    "source": "opentix",
+    "performers": [
+      "動漫",
+      "ACG",
+      "航海王"
+    ],
+    "category": "室內樂",
+    "dates": [
+      {
+        "datetime": "2026-12-12T11:30:00+00:00",
+        "venue": "文山劇場",
+        "city": "台北",
+        "status": "on_sale"
+      },
+      {
+        "datetime": "2026-12-26T11:00:00+00:00",
+        "venue": "高雄市文化中心至善廳",
+        "city": "高雄",
+        "status": "on_sale"
+      }
+    ],
+    "posterUrl": "https://s3.resource.opentix.life/upload/program/1773373817347qVFMATLJ3L.png",
+    "ticketUrl": "https://www.opentix.life/event/2032303556119486465",
+    "priceRange": "NT$ 800 - 1,200",
+    "aiSummary": "✨ Anisonic Anime: ACG Music Festival",
+    "description": "《聲動漫:ACG音樂祭》"
+  },
+  {
     "id": "opentix-2013173153050226689",
     "title": "屏東演藝廳《沙龍音樂會》",
     "organizer": "屏東縣政府",
@@ -524,6 +487,31 @@
     "priceRange": "NT$ 800 - 2,200",
     "aiSummary": "⭐️ 花格子藝術有限公司 風動室內樂團 精選呈獻",
     "description": "2026風動室內樂團《公主百分百2》生日驚喜"
+  },
+  {
+    "id": "opentix-2028634382323146752",
+    "title": "魔幻樂章-銅管村嘉年華",
+    "organizer": "金喇叭銅管樂團",
+    "source": "opentix",
+    "performers": [
+      "親子音樂會",
+      "銅管",
+      "金喇叭"
+    ],
+    "category": "室內樂",
+    "dates": [
+      {
+        "datetime": "2026-12-19T06:30:00+00:00",
+        "venue": "嘉義縣表演藝術中心演藝廳",
+        "city": "嘉義",
+        "status": "on_sale"
+      }
+    ],
+    "posterUrl": "https://s3.resource.opentix.life/upload/program/1787904781557raA1j1l4go.png",
+    "ticketUrl": "https://www.opentix.life/event/2028634382323146752",
+    "priceRange": "NT$ 300 - 1,200",
+    "aiSummary": "⭐️ 金喇叭銅管樂團 精選呈獻",
+    "description": "魔幻樂章-銅管村嘉年華"
   },
   {
     "id": "opentix-2030929112406941697",
