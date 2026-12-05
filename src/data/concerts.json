@@ -138,74 +138,6 @@
     "description": "MNA 牛耳藝術官方主辦頂尖音樂盛事 — &quot;𝘼𝙩𝙩𝙖𝙘𝙠 𝙤𝙣 𝙏𝙞𝙩𝙖𝙣&quot; -𝘽𝙚𝙮𝙤𝙣𝙙 𝙩𝙝𝙚 𝙒𝙖𝙡𝙡𝙨 𝙒𝙤𝙧𝙡𝙙 𝙏𝙤𝙪𝙧-，更多巡演場次與節目細節請參閱官方詳情。"
   },
   {
-    "id": "opentix-2010907685806804993",
-    "title": "巴洛克獨奏家樂團《倫敦巴赫》",
-    "organizer": "巴洛克獨奏家樂團",
-    "source": "opentix",
-    "performers": [
-      "巴洛克獨奏家樂團",
-      "侯柔安",
-      "古鋼琴"
-    ],
-    "category": "鋼琴獨奏",
-    "dates": [
-      {
-        "datetime": "2026-12-04T11:30:00+00:00",
-        "venue": "臺中國家歌劇院小劇場",
-        "city": "台中",
-        "status": "on_sale"
-      },
-      {
-        "datetime": "2026-12-06T06:30:00+00:00",
-        "venue": "衛武營國家藝術文化中心表演廳",
-        "city": "高雄",
-        "status": "on_sale"
-      },
-      {
-        "datetime": "2026-12-13T06:30:00+00:00",
-        "venue": "誠品表演廳",
-        "city": "台北",
-        "status": "on_sale"
-      }
-    ],
-    "posterUrl": "https://s3.resource.opentix.life/upload/program/1792146279179wa8sOSEJhs.png",
-    "ticketUrl": "https://www.opentix.life/event/2010907685806804993",
-    "priceRange": "NT$ 800 - 2,200",
-    "aiSummary": "✨ The London Bach",
-    "description": "巴洛克獨奏家樂團《倫敦巴赫》"
-  },
-  {
-    "id": "opentix-2043639453032493057",
-    "title": "聽聽 彈談XX～至尊巴赫「舞韻」",
-    "organizer": "含光藝術工作室",
-    "source": "opentix",
-    "performers": [
-      "巴赫",
-      "廖皎含",
-      "聽聽彈談"
-    ],
-    "category": "鋼琴獨奏",
-    "dates": [
-      {
-        "datetime": "2026-12-04T11:30:00+00:00",
-        "venue": "衛武營國家藝術文化中心表演廳",
-        "city": "高雄",
-        "status": "on_sale"
-      },
-      {
-        "datetime": "2026-12-19T06:30:00+00:00",
-        "venue": "國家兩廳院演奏廳",
-        "city": "台北",
-        "status": "on_sale"
-      }
-    ],
-    "posterUrl": "https://s3.resource.opentix.life/upload/program/1782183366744q0GNNQbcgA.jpeg",
-    "ticketUrl": "https://www.opentix.life/event/2043639453032493057",
-    "priceRange": "NT$ 300 - 500",
-    "aiSummary": "✨ Supreme Bach-Rhythmic Breath",
-    "description": "聽聽 彈談XX～至尊巴赫「舞韻」"
-  },
-  {
     "id": "opentix-2037052180295278593",
     "title": "十方樂集30週年特別企劃：系列音樂會&講座",
     "organizer": "十方樂集有限公司",
@@ -240,6 +172,37 @@
     "priceRange": "NT$ 500 - 800",
     "aiSummary": "✨ Music Forum, 30th anniversary projects : Series Concerts & Conference",
     "description": "十方樂集30週年特別企劃：系列音樂會&講座"
+  },
+  {
+    "id": "opentix-2010907685806804993",
+    "title": "巴洛克獨奏家樂團《倫敦巴赫》",
+    "organizer": "巴洛克獨奏家樂團",
+    "source": "opentix",
+    "performers": [
+      "巴洛克獨奏家樂團",
+      "侯柔安",
+      "古鋼琴"
+    ],
+    "category": "鋼琴獨奏",
+    "dates": [
+      {
+        "datetime": "2026-12-06T06:30:00+00:00",
+        "venue": "衛武營國家藝術文化中心表演廳",
+        "city": "高雄",
+        "status": "on_sale"
+      },
+      {
+        "datetime": "2026-12-13T06:30:00+00:00",
+        "venue": "誠品表演廳",
+        "city": "台北",
+        "status": "on_sale"
+      }
+    ],
+    "posterUrl": "https://s3.resource.opentix.life/upload/program/1792146279179wa8sOSEJhs.png",
+    "ticketUrl": "https://www.opentix.life/event/2010907685806804993",
+    "priceRange": "NT$ 800 - 2,200",
+    "aiSummary": "✨ The London Bach",
+    "description": "巴洛克獨奏家樂團《倫敦巴赫》"
   },
   {
     "id": "opentix-1992893712205377537",
@@ -483,6 +446,31 @@
     "description": "魔幻樂章-銅管村嘉年華"
   },
   {
+    "id": "opentix-2043639453032493057",
+    "title": "聽聽 彈談XX～至尊巴赫「舞韻」",
+    "organizer": "含光藝術工作室",
+    "source": "opentix",
+    "performers": [
+      "巴赫",
+      "廖皎含",
+      "聽聽彈談"
+    ],
+    "category": "鋼琴獨奏",
+    "dates": [
+      {
+        "datetime": "2026-12-19T06:30:00+00:00",
+        "venue": "國家兩廳院演奏廳",
+        "city": "台北",
+        "status": "on_sale"
+      }
+    ],
+    "posterUrl": "https://s3.resource.opentix.life/upload/program/1782183366744q0GNNQbcgA.jpeg",
+    "ticketUrl": "https://www.opentix.life/event/2043639453032493057",
+    "priceRange": "NT$ 300 - 500",
+    "aiSummary": "✨ Supreme Bach-Rhythmic Breath",
+    "description": "聽聽 彈談XX～至尊巴赫「舞韻」"
+  },
+  {
     "id": "opentix-2030929112406941697",
     "title": "【2026 TSO 室內沙龍】中聲紀事",
     "organizer": "臺北市立交響樂團",
@@ -501,7 +489,7 @@
         "status": "on_sale"
       }
     ],
-    "posterUrl": "https://s3.resource.opentix.life/upload/program/1775115792612YXuFECpj2X.jpeg",
+    "posterUrl": "https://s3.resource.opentix.life/upload/program/1796355437141mmvB746qoN.jpeg",
     "ticketUrl": "https://www.opentix.life/event/2030929112406941697",
     "priceRange": "NT$ 200 - 500",
     "aiSummary": "✨ Viola Chamber Concert",
@@ -557,7 +545,7 @@
         "status": "on_sale"
       }
     ],
-    "posterUrl": "https://s3.resource.opentix.life/upload/program/1773307876244N2eESmGcBc.jpeg",
+    "posterUrl": "https://s3.resource.opentix.life/upload/program/1796355482618f853CeXTa9.jpeg",
     "ticketUrl": "https://www.opentix.life/event/2030931388949524481",
     "priceRange": "NT$ 200 - 500",
     "aiSummary": "✨ Chamber Concert for Strings and Saxophone",
