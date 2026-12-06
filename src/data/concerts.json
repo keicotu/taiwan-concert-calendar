@@ -138,42 +138,6 @@
     "description": "MNA 牛耳藝術官方主辦頂尖音樂盛事 — &quot;𝘼𝙩𝙩𝙖𝙘𝙠 𝙤𝙣 𝙏𝙞𝙩𝙖𝙣&quot; -𝘽𝙚𝙮𝙤𝙣𝙙 𝙩𝙝𝙚 𝙒𝙖𝙡𝙡𝙨 𝙒𝙤𝙧𝙡𝙙 𝙏𝙤𝙪𝙧-，更多巡演場次與節目細節請參閱官方詳情。"
   },
   {
-    "id": "opentix-2037052180295278593",
-    "title": "十方樂集30週年特別企劃：系列音樂會&講座",
-    "organizer": "十方樂集有限公司",
-    "source": "opentix",
-    "performers": [
-      "十方樂集",
-      "十方三十"
-    ],
-    "category": "室內樂",
-    "dates": [
-      {
-        "datetime": "2026-12-05T06:30:00+00:00",
-        "venue": "十方樂集音樂劇場",
-        "city": "台北",
-        "status": "on_sale"
-      },
-      {
-        "datetime": "2026-12-12T06:30:00+00:00",
-        "venue": "十方樂集音樂劇場",
-        "city": "台北",
-        "status": "on_sale"
-      },
-      {
-        "datetime": "2026-12-27T06:30:00+00:00",
-        "venue": "十方樂集音樂劇場",
-        "city": "台北",
-        "status": "on_sale"
-      }
-    ],
-    "posterUrl": "https://s3.resource.opentix.life/upload/program/1776744688339Ys4n82OkdI.jpeg",
-    "ticketUrl": "https://www.opentix.life/event/2037052180295278593",
-    "priceRange": "NT$ 500 - 800",
-    "aiSummary": "✨ Music Forum, 30th anniversary projects : Series Concerts & Conference",
-    "description": "十方樂集30週年特別企劃：系列音樂會&講座"
-  },
-  {
     "id": "opentix-2010907685806804993",
     "title": "巴洛克獨奏家樂團《倫敦巴赫》",
     "organizer": "巴洛克獨奏家樂團",
@@ -259,6 +223,36 @@
     "priceRange": "NT$ 800 - 1,200",
     "aiSummary": "✨ \"Feast of Sound: Hayao Miyazaki Animation Concert\"",
     "description": "《聲之響宴:宮崎駿動畫音樂會》"
+  },
+  {
+    "id": "opentix-2037052180295278593",
+    "title": "十方樂集30週年特別企劃：系列音樂會&講座",
+    "organizer": "十方樂集有限公司",
+    "source": "opentix",
+    "performers": [
+      "十方樂集",
+      "十方三十"
+    ],
+    "category": "室內樂",
+    "dates": [
+      {
+        "datetime": "2026-12-12T06:30:00+00:00",
+        "venue": "十方樂集音樂劇場",
+        "city": "台北",
+        "status": "on_sale"
+      },
+      {
+        "datetime": "2026-12-27T06:30:00+00:00",
+        "venue": "十方樂集音樂劇場",
+        "city": "台北",
+        "status": "on_sale"
+      }
+    ],
+    "posterUrl": "https://s3.resource.opentix.life/upload/program/1776744688339Ys4n82OkdI.jpeg",
+    "ticketUrl": "https://www.opentix.life/event/2037052180295278593",
+    "priceRange": "NT$ 500 - 800",
+    "aiSummary": "✨ Music Forum, 30th anniversary projects : Series Concerts & Conference",
+    "description": "十方樂集30週年特別企劃：系列音樂會&講座"
   },
   {
     "id": "opentix-2032303556119486465",
