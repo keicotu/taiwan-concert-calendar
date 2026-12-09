@@ -23,29 +23,6 @@
     "description": "MNA 牛耳藝術官方主辦頂尖音樂盛事 — Philharmonix，更多巡演場次與節目細節請參閱官方詳情。"
   },
   {
-    "id": "mna-776",
-    "title": "【MNA 牛耳藝術】Teodor Currentzis and Utopia Orchestra",
-    "organizer": "MNA 牛耳藝術",
-    "source": "mna",
-    "performers": [
-      "Teodor Currentzis and Utopia Orchestra"
-    ],
-    "category": "交響樂",
-    "dates": [
-      {
-        "datetime": "2026-11-25T19:30:00+00:00",
-        "venue": "臺北國家音樂廳",
-        "city": "台北",
-        "status": "on_sale"
-      }
-    ],
-    "posterUrl": "https://www.mna.com.tw/storage/app/uploads/public/6ae/ac9/cc6/6aeac9cc6dd30444163160.jpg",
-    "ticketUrl": "https://ticket.mna.com.tw/UTK0102_?TYPE=0",
-    "priceRange": "詳見牛耳售票系統",
-    "aiSummary": "⭐️ MNA 牛耳藝術年度呈獻：Teodor Currentzis and Utopia Orchestra",
-    "description": "MNA 牛耳藝術官方主辦頂尖音樂盛事 — Teodor Currentzis and Utopia Orchestra，更多巡演場次與節目細節請參閱官方詳情。"
-  },
-  {
     "id": "mna-778",
     "title": "【MNA 牛耳藝術】Lang Lang Piano Recital",
     "organizer": "MNA 牛耳藝術",
@@ -90,29 +67,6 @@
     "priceRange": "詳見牛耳售票系統",
     "aiSummary": "⭐️ MNA 牛耳藝術年度呈獻：INTERSTELLAR LIVE",
     "description": "MNA 牛耳藝術官方主辦頂尖音樂盛事 — INTERSTELLAR LIVE，更多巡演場次與節目細節請參閱官方詳情。"
-  },
-  {
-    "id": "mna-775",
-    "title": "【MNA 牛耳藝術】Yuja Wang and Mahler Chamber Orchestra",
-    "organizer": "MNA 牛耳藝術",
-    "source": "mna",
-    "performers": [
-      "Yuja Wang and Mahler Chamber Orchestra"
-    ],
-    "category": "交響樂",
-    "dates": [
-      {
-        "datetime": "2026-11-25T19:30:00+00:00",
-        "venue": "國家音樂廳",
-        "city": "台北",
-        "status": "on_sale"
-      }
-    ],
-    "posterUrl": "https://www.mna.com.tw/storage/app/uploads/public/6ae/85f/2ed/6ae85f2ed0f71912802512.jpg",
-    "ticketUrl": "https://ticket.mna.com.tw/UTK0102_?TYPE=0",
-    "priceRange": "詳見牛耳售票系統",
-    "aiSummary": "⭐️ MNA 牛耳藝術年度呈獻：Yuja Wang and Mahler Chamber Orchestra",
-    "description": "MNA 牛耳藝術官方主辦頂尖音樂盛事 — Yuja Wang and Mahler Chamber Orchestra，更多巡演場次與節目細節請參閱官方詳情。"
   },
   {
     "id": "mna-780",
