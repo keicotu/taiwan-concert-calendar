@@ -92,92 +92,6 @@
     "description": "MNA 牛耳藝術官方主辦頂尖音樂盛事 — &quot;𝘼𝙩𝙩𝙖𝙘𝙠 𝙤𝙣 𝙏𝙞𝙩𝙖𝙣&quot; -𝘽𝙚𝙮𝙤𝙣𝙙 𝙩𝙝𝙚 𝙒𝙖𝙡𝙡𝙨 𝙒𝙤𝙧𝙡𝙙 𝙏𝙤𝙪𝙧-，更多巡演場次與節目細節請參閱官方詳情。"
   },
   {
-    "id": "opentix-1992893712205377537",
-    "title": "【2026 TSO 首席指揮】里柏瑞契、安德佐夫斯基與TSO",
-    "organizer": "臺北市立交響樂團",
-    "source": "opentix",
-    "performers": [
-      "皇帝",
-      "里柏瑞契",
-      "安德佐夫斯基"
-    ],
-    "category": "交響樂",
-    "dates": [
-      {
-        "datetime": "2026-12-11T11:30:00+00:00",
-        "venue": "國家音樂廳",
-        "city": "台北",
-        "status": "on_sale"
-      }
-    ],
-    "posterUrl": "https://s3.resource.opentix.life/upload/program/1792567658758whcKSue1Mt.jpeg",
-    "ticketUrl": "https://www.opentix.life/event/1992893712205377537",
-    "priceRange": "NT$ 300 - 2,000",
-    "aiSummary": "✨ Alexander Liebreich, Piotr Anderszewski & TSO",
-    "description": "【2026 TSO 首席指揮】里柏瑞契、安德佐夫斯基與TSO"
-  },
-  {
-    "id": "opentix-2032017897215483905",
-    "title": "《聲之響宴:宮崎駿動畫音樂會》",
-    "organizer": "聲動室內樂團",
-    "source": "opentix",
-    "performers": [
-      "宮崎駿",
-      "薩克斯風五重奏",
-      "千與千尋"
-    ],
-    "category": "室內樂",
-    "dates": [
-      {
-        "datetime": "2026-12-12T06:30:00+00:00",
-        "venue": "文山劇場",
-        "city": "台北",
-        "status": "on_sale"
-      },
-      {
-        "datetime": "2026-12-26T06:30:00+00:00",
-        "venue": "高雄市文化中心至善廳",
-        "city": "高雄",
-        "status": "on_sale"
-      }
-    ],
-    "posterUrl": "https://s3.resource.opentix.life/upload/program/1773305666573HMPHk2x1Ym.png",
-    "ticketUrl": "https://www.opentix.life/event/2032017897215483905",
-    "priceRange": "NT$ 800 - 1,200",
-    "aiSummary": "✨ \"Feast of Sound: Hayao Miyazaki Animation Concert\"",
-    "description": "《聲之響宴:宮崎駿動畫音樂會》"
-  },
-  {
-    "id": "opentix-2037052180295278593",
-    "title": "十方樂集30週年特別企劃：系列音樂會&講座",
-    "organizer": "十方樂集有限公司",
-    "source": "opentix",
-    "performers": [
-      "十方樂集",
-      "十方三十"
-    ],
-    "category": "室內樂",
-    "dates": [
-      {
-        "datetime": "2026-12-12T06:30:00+00:00",
-        "venue": "十方樂集音樂劇場",
-        "city": "台北",
-        "status": "on_sale"
-      },
-      {
-        "datetime": "2026-12-27T06:30:00+00:00",
-        "venue": "十方樂集音樂劇場",
-        "city": "台北",
-        "status": "on_sale"
-      }
-    ],
-    "posterUrl": "https://s3.resource.opentix.life/upload/program/1776744688339Ys4n82OkdI.jpeg",
-    "ticketUrl": "https://www.opentix.life/event/2037052180295278593",
-    "priceRange": "NT$ 500 - 800",
-    "aiSummary": "✨ Music Forum, 30th anniversary projects : Series Concerts & Conference",
-    "description": "十方樂集30週年特別企劃：系列音樂會&講座"
-  },
-  {
     "id": "opentix-2032303556119486465",
     "title": "《聲動漫:ACG音樂祭》",
     "organizer": "聲動室內樂團",
@@ -332,6 +246,29 @@
     "description": "2026風動室內樂團《無限》ACG電玩動漫音樂會"
   },
   {
+    "id": "opentix-2060315517627953153",
+    "title": "絢麗系列 — HIMARI 小提琴獨奏會",
+    "organizer": "社團法人臺北市巴哈靈感音樂文化協會",
+    "source": "opentix",
+    "performers": [
+      "小提琴"
+    ],
+    "category": "鋼琴獨奏",
+    "dates": [
+      {
+        "datetime": "2026-12-18T11:30:00+00:00",
+        "venue": "衛武營國家藝術文化中心音樂廳",
+        "city": "高雄",
+        "status": "on_sale"
+      }
+    ],
+    "posterUrl": "https://s3.resource.opentix.life/upload/program/1780459385614MvrO0bntr6.jpeg",
+    "ticketUrl": "https://www.opentix.life/event/2060315517627953153",
+    "priceRange": "NT$ 800 - 3,600",
+    "aiSummary": "✨ The Magnificent Series — HIMARI Violin Recital",
+    "description": "絢麗系列 — HIMARI 小提琴獨奏會"
+  },
+  {
     "id": "opentix-1956171631240474625",
     "title": "2026風動室內樂團《公主百分百2》生日驚喜",
     "organizer": "花格子藝術有限公司 風動室內樂團",
@@ -436,6 +373,55 @@
     "priceRange": "NT$ 200 - 500",
     "aiSummary": "✨ Viola Chamber Concert",
     "description": "【2026 TSO 室內沙龍】中聲紀事"
+  },
+  {
+    "id": "opentix-2032017897215483905",
+    "title": "《聲之響宴:宮崎駿動畫音樂會》",
+    "organizer": "聲動室內樂團",
+    "source": "opentix",
+    "performers": [
+      "宮崎駿",
+      "薩克斯風五重奏",
+      "千與千尋"
+    ],
+    "category": "室內樂",
+    "dates": [
+      {
+        "datetime": "2026-12-26T06:30:00+00:00",
+        "venue": "高雄市文化中心至善廳",
+        "city": "高雄",
+        "status": "on_sale"
+      }
+    ],
+    "posterUrl": "https://s3.resource.opentix.life/upload/program/1773305666573HMPHk2x1Ym.png",
+    "ticketUrl": "https://www.opentix.life/event/2032017897215483905",
+    "priceRange": "NT$ 800 - 1,200",
+    "aiSummary": "✨ \"Feast of Sound: Hayao Miyazaki Animation Concert\"",
+    "description": "《聲之響宴:宮崎駿動畫音樂會》"
+  },
+  {
+    "id": "opentix-2037052180295278593",
+    "title": "十方樂集30週年特別企劃：系列音樂會&講座",
+    "organizer": "十方樂集有限公司",
+    "source": "opentix",
+    "performers": [
+      "十方樂集",
+      "十方三十"
+    ],
+    "category": "室內樂",
+    "dates": [
+      {
+        "datetime": "2026-12-27T06:30:00+00:00",
+        "venue": "十方樂集音樂劇場",
+        "city": "台北",
+        "status": "on_sale"
+      }
+    ],
+    "posterUrl": "https://s3.resource.opentix.life/upload/program/1776744688339Ys4n82OkdI.jpeg",
+    "ticketUrl": "https://www.opentix.life/event/2037052180295278593",
+    "priceRange": "NT$ 800",
+    "aiSummary": "✨ Music Forum, 30th anniversary projects : Series Concerts & Conference",
+    "description": "十方樂集30週年特別企劃：系列音樂會&講座"
   },
   {
     "id": "opentix-2013099814073860097",
