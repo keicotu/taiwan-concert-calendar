@@ -92,31 +92,6 @@
     "description": "MNA 牛耳藝術官方主辦頂尖音樂盛事 — &quot;𝘼𝙩𝙩𝙖𝙘𝙠 𝙤𝙣 𝙏𝙞𝙩𝙖𝙣&quot; -𝘽𝙚𝙮𝙤𝙣𝙙 𝙩𝙝𝙚 𝙒𝙖𝙡𝙡𝙨 𝙒𝙤𝙧𝙡𝙙 𝙏𝙤𝙪𝙧-，更多巡演場次與節目細節請參閱官方詳情。"
   },
   {
-    "id": "opentix-1955916913608867841",
-    "title": "2026風動室內樂團《無限》ACG電玩動漫音樂會",
-    "organizer": "花格子藝術有限公司 風動室內樂團",
-    "source": "opentix",
-    "performers": [
-      "電玩動漫",
-      "無限",
-      "風動"
-    ],
-    "category": "室內樂",
-    "dates": [
-      {
-        "datetime": "2026-12-13T11:30:00+00:00",
-        "venue": "臺北表演藝術中心 大劇院",
-        "city": "台北",
-        "status": "on_sale"
-      }
-    ],
-    "posterUrl": "https://s3.resource.opentix.life/upload/program/1790956339672p0u8fzUvTu.jpeg",
-    "ticketUrl": "https://www.opentix.life/event/1955916913608867841",
-    "priceRange": "NT$ 800 - 2,200",
-    "aiSummary": "⭐️ 花格子藝術有限公司 風動室內樂團 精選呈獻",
-    "description": "2026風動室內樂團《無限》ACG電玩動漫音樂會"
-  },
-  {
     "id": "opentix-2060315517627953153",
     "title": "絢麗系列 — HIMARI 小提琴獨奏會",
     "organizer": "社團法人臺北市巴哈靈感音樂文化協會",
@@ -439,6 +414,86 @@
     "priceRange": "NT$ 200 - 500",
     "aiSummary": "✨ Chamber Concert for Strings and Saxophone",
     "description": "【2026 TSO 室內沙龍】交織的語言：歐洲室內樂的對話"
+  },
+  {
+    "id": "opentix-2068970591988879361",
+    "title": "2027風動室內樂團《無限》ACG交響音樂會",
+    "organizer": "花格子藝術有限公司 風動室內樂團",
+    "source": "opentix",
+    "performers": [
+      "無限",
+      "風動",
+      "ACG"
+    ],
+    "category": "交響樂",
+    "dates": [
+      {
+        "datetime": "2027-01-08T11:30:00+00:00",
+        "venue": "臺中市中山堂",
+        "city": "台中",
+        "status": "on_sale"
+      },
+      {
+        "datetime": "2027-05-15T11:30:00+00:00",
+        "venue": "臺北表演藝術中心 大劇院",
+        "city": "台北",
+        "status": "on_sale"
+      },
+      {
+        "datetime": "2027-05-29T11:30:00+00:00",
+        "venue": "中壢藝術館音樂廳",
+        "city": "桃園",
+        "status": "on_sale"
+      },
+      {
+        "datetime": "2027-12-11T11:30:00+00:00",
+        "venue": "桃園展演中心展演廳",
+        "city": "桃園",
+        "status": "on_sale"
+      }
+    ],
+    "posterUrl": "https://s3.resource.opentix.life/upload/program/1790850361931LMc3nxDsqJ.png",
+    "ticketUrl": "https://www.opentix.life/event/2068970591988879361",
+    "priceRange": "NT$ 800 - 2,200",
+    "aiSummary": "⭐️ 花格子藝術有限公司 風動室內樂團 精選呈獻",
+    "description": "2027風動室內樂團《無限》ACG交響音樂會"
+  },
+  {
+    "id": "opentix-2069253113025007617",
+    "title": "2027風動室內樂團《無限》電影配樂音樂會",
+    "organizer": "花格子藝術有限公司 風動室內樂團",
+    "source": "opentix",
+    "performers": [
+      "電影配樂",
+      "無限",
+      "風動"
+    ],
+    "category": "室內樂",
+    "dates": [
+      {
+        "datetime": "2027-01-09T11:30:00+00:00",
+        "venue": "臺中市中山堂",
+        "city": "台中",
+        "status": "on_sale"
+      },
+      {
+        "datetime": "2027-05-16T06:30:00+00:00",
+        "venue": "臺北表演藝術中心 大劇院",
+        "city": "台北",
+        "status": "on_sale"
+      },
+      {
+        "datetime": "2027-12-12T06:30:00+00:00",
+        "venue": "桃園展演中心展演廳",
+        "city": "桃園",
+        "status": "on_sale"
+      }
+    ],
+    "posterUrl": "https://s3.resource.opentix.life/upload/program/17829590302112JIMbINvBF.png",
+    "ticketUrl": "https://www.opentix.life/event/2069253113025007617",
+    "priceRange": "NT$ 800 - 2,200",
+    "aiSummary": "⭐️ 花格子藝術有限公司 風動室內樂團 精選呈獻",
+    "description": "2027風動室內樂團《無限》電影配樂音樂會"
   },
   {
     "id": "opentix-2051212395088396288",
