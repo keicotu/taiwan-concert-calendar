@@ -92,29 +92,6 @@
     "description": "MNA 牛耳藝術官方主辦頂尖音樂盛事 — &quot;𝘼𝙩𝙩𝙖𝙘𝙠 𝙤𝙣 𝙏𝙞𝙩𝙖𝙣&quot; -𝘽𝙚𝙮𝙤𝙣𝙙 𝙩𝙝𝙚 𝙒𝙖𝙡𝙡𝙨 𝙒𝙤𝙧𝙡𝙙 𝙏𝙤𝙪𝙧-，更多巡演場次與節目細節請參閱官方詳情。"
   },
   {
-    "id": "opentix-2060315517627953153",
-    "title": "絢麗系列 — HIMARI 小提琴獨奏會",
-    "organizer": "社團法人臺北市巴哈靈感音樂文化協會",
-    "source": "opentix",
-    "performers": [
-      "小提琴"
-    ],
-    "category": "鋼琴獨奏",
-    "dates": [
-      {
-        "datetime": "2026-12-18T11:30:00+00:00",
-        "venue": "衛武營國家藝術文化中心音樂廳",
-        "city": "高雄",
-        "status": "on_sale"
-      }
-    ],
-    "posterUrl": "https://s3.resource.opentix.life/upload/program/1780459385614MvrO0bntr6.jpeg",
-    "ticketUrl": "https://www.opentix.life/event/2060315517627953153",
-    "priceRange": "NT$ 800 - 3,600",
-    "aiSummary": "✨ The Magnificent Series — HIMARI Violin Recital",
-    "description": "絢麗系列 — HIMARI 小提琴獨奏會"
-  },
-  {
     "id": "opentix-1956171631240474625",
     "title": "2026風動室內樂團《公主百分百2》生日驚喜",
     "organizer": "花格子藝術有限公司 風動室內樂團",
@@ -500,6 +477,43 @@
     "priceRange": "NT$ 800 - 2,200",
     "aiSummary": "⭐️ 花格子藝術有限公司 風動室內樂團 精選呈獻",
     "description": "2027風動室內樂團《無限》宮崎駿動畫音樂精選"
+  },
+  {
+    "id": "opentix-2069253113025007617",
+    "title": "2027風動室內樂團《無限》電影配樂音樂會",
+    "organizer": "花格子藝術有限公司 風動室內樂團",
+    "source": "opentix",
+    "performers": [
+      "電影配樂",
+      "無限",
+      "風動"
+    ],
+    "category": "室內樂",
+    "dates": [
+      {
+        "datetime": "2027-01-09T11:30:00+00:00",
+        "venue": "臺中市中山堂",
+        "city": "台中",
+        "status": "on_sale"
+      },
+      {
+        "datetime": "2027-05-16T06:30:00+00:00",
+        "venue": "臺北表演藝術中心 大劇院",
+        "city": "台北",
+        "status": "on_sale"
+      },
+      {
+        "datetime": "2027-12-12T06:30:00+00:00",
+        "venue": "桃園展演中心展演廳",
+        "city": "桃園",
+        "status": "on_sale"
+      }
+    ],
+    "posterUrl": "https://s3.resource.opentix.life/upload/program/17829590302112JIMbINvBF.png",
+    "ticketUrl": "https://www.opentix.life/event/2069253113025007617",
+    "priceRange": "NT$ 800 - 2,200",
+    "aiSummary": "⭐️ 花格子藝術有限公司 風動室內樂團 精選呈獻",
+    "description": "2027風動室內樂團《無限》電影配樂音樂會"
   },
   {
     "id": "opentix-2051212395088396288",
