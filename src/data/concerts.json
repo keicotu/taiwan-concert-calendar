@@ -92,71 +92,6 @@
     "description": "MNA 牛耳藝術官方主辦頂尖音樂盛事 — &quot;𝘼𝙩𝙩𝙖𝙘𝙠 𝙤𝙣 𝙏𝙞𝙩𝙖𝙣&quot; -𝘽𝙚𝙮𝙤𝙣𝙙 𝙩𝙝𝙚 𝙒𝙖𝙡𝙡𝙨 𝙒𝙤𝙧𝙡𝙙 𝙏𝙤𝙪𝙧-，更多巡演場次與節目細節請參閱官方詳情。"
   },
   {
-    "id": "opentix-2013173153050226689",
-    "title": "屏東演藝廳《沙龍音樂會》",
-    "organizer": "屏東縣政府",
-    "source": "opentix",
-    "performers": [
-      "屏東演藝廳",
-      "沙龍音樂會"
-    ],
-    "category": "室內樂",
-    "dates": [
-      {
-        "datetime": "2026-12-20T03:00:00+00:00",
-        "venue": "屏東演藝廳音樂廳 大廳",
-        "city": "屏東",
-        "status": "on_sale"
-      },
-      {
-        "datetime": "2027-01-10T03:00:00+00:00",
-        "venue": "屏東演藝廳音樂廳 大廳",
-        "city": "屏東",
-        "status": "on_sale"
-      },
-      {
-        "datetime": "2027-01-17T03:00:00+00:00",
-        "venue": "屏東演藝廳音樂廳 大廳",
-        "city": "屏東",
-        "status": "on_sale"
-      },
-      {
-        "datetime": "2027-02-21T03:00:00+00:00",
-        "venue": "屏東演藝廳音樂廳 大廳",
-        "city": "屏東",
-        "status": "on_sale"
-      }
-    ],
-    "posterUrl": "https://s3.resource.opentix.life/upload/program/1768813727780HF8HpS1bec.png",
-    "ticketUrl": "https://www.opentix.life/event/2013173153050226689",
-    "priceRange": "NT$ 50",
-    "aiSummary": "⭐️ 屏東縣政府 精選呈獻",
-    "description": "屏東演藝廳《沙龍音樂會》"
-  },
-  {
-    "id": "opentix-2060701239226236928",
-    "title": "力晶2026藝文饗宴 — HIMARI 小提琴獨奏會",
-    "organizer": "社團法人臺北市巴哈靈感音樂文化協會",
-    "source": "opentix",
-    "performers": [
-      "小提琴"
-    ],
-    "category": "鋼琴獨奏",
-    "dates": [
-      {
-        "datetime": "2026-12-20T11:00:00+00:00",
-        "venue": "國家音樂廳",
-        "city": "台北",
-        "status": "on_sale"
-      }
-    ],
-    "posterUrl": "https://s3.resource.opentix.life/upload/program/1780460010776R2c3oU1YVp.jpeg",
-    "ticketUrl": "https://www.opentix.life/event/2060701239226236928",
-    "priceRange": "NT$ 800 - 4,000",
-    "aiSummary": "✨ Powerchip 2026 Classic Series — HIMARI Violin Recital",
-    "description": "力晶2026藝文饗宴 — HIMARI 小提琴獨奏會"
-  },
-  {
     "id": "opentix-2030929112406941697",
     "title": "【2026 TSO 室內沙龍】中聲紀事",
     "organizer": "臺北市立交響樂團",
@@ -485,8 +420,8 @@
     "description": "2027風動室內樂團《無限》電影配樂音樂會"
   },
   {
-    "id": "opentix-2074385131019624448",
-    "title": "力晶2027藝文饗宴－NSO黃俊文與好朋友們《浪漫迴廊》",
+    "id": "opentix-2074384200694501377",
+    "title": "力晶2027藝文饗宴－NSO黃俊文與好朋友們《傳承．蕭斯塔科維契透視》",
     "organizer": "國家表演藝術中心國家交響樂團",
     "source": "opentix",
     "performers": [
@@ -497,17 +432,76 @@
     "category": "交響樂",
     "dates": [
       {
-        "datetime": "2027-01-10T07:00:00+00:00",
+        "datetime": "2027-01-09T11:30:00+00:00",
         "venue": "國家音樂廳",
         "city": "台北",
         "status": "on_sale"
       }
     ],
-    "posterUrl": "https://s3.resource.opentix.life/upload/program/1796030800033PB6RrAlzw1.jpeg",
-    "ticketUrl": "https://www.opentix.life/event/2074385131019624448",
+    "posterUrl": "https://s3.resource.opentix.life/upload/program/17963535750978DMxykn3Gt.jpeg",
+    "ticketUrl": "https://www.opentix.life/event/2074384200694501377",
     "priceRange": "NT$ 400 - 3,000",
-    "aiSummary": "✨ Powerchip 2027 Classic Series - NSO Paul Huang & Friends - Romantic Passages",
-    "description": "力晶2027藝文饗宴－NSO黃俊文與好朋友們《浪漫迴廊》"
+    "aiSummary": "✨ Powerchip 2027 Classic Series - NSO Paul Huang & Friends - Shostakovich Perspectives",
+    "description": "力晶2027藝文饗宴－NSO黃俊文與好朋友們《傳承．蕭斯塔科維契透視》"
+  },
+  {
+    "id": "opentix-2013173153050226689",
+    "title": "屏東演藝廳《沙龍音樂會》",
+    "organizer": "屏東縣政府",
+    "source": "opentix",
+    "performers": [
+      "屏東演藝廳",
+      "沙龍音樂會"
+    ],
+    "category": "室內樂",
+    "dates": [
+      {
+        "datetime": "2027-01-10T03:00:00+00:00",
+        "venue": "屏東演藝廳音樂廳 大廳",
+        "city": "屏東",
+        "status": "on_sale"
+      },
+      {
+        "datetime": "2027-01-17T03:00:00+00:00",
+        "venue": "屏東演藝廳音樂廳 大廳",
+        "city": "屏東",
+        "status": "on_sale"
+      },
+      {
+        "datetime": "2027-02-21T03:00:00+00:00",
+        "venue": "屏東演藝廳音樂廳 大廳",
+        "city": "屏東",
+        "status": "on_sale"
+      }
+    ],
+    "posterUrl": "https://s3.resource.opentix.life/upload/program/1768813727780HF8HpS1bec.png",
+    "ticketUrl": "https://www.opentix.life/event/2013173153050226689",
+    "priceRange": "NT$ 50",
+    "aiSummary": "⭐️ 屏東縣政府 精選呈獻",
+    "description": "屏東演藝廳《沙龍音樂會》"
+  },
+  {
+    "id": "opentix-2072957490703167489",
+    "title": "《一千零一夜》博雷科、諏訪內晶子與NSO",
+    "organizer": "國家表演藝術中心國家交響樂團 衛武營國家藝術文化中心",
+    "source": "opentix",
+    "performers": [
+      "NSO"
+    ],
+    "category": "交響樂",
+    "dates": [
+      {
+        "datetime": "2027-02-25T11:30:00+00:00",
+        "venue": "國家音樂廳",
+        "city": "台北",
+        "status": "on_sale"
+      }
+    ],
+    "posterUrl": "https://s3.resource.opentix.life/upload/program/1783411671324yTha2g97qa.jpeg",
+    "ticketUrl": "https://www.opentix.life/event/2072957490703167489",
+    "priceRange": "NT$ 500 - 3,600",
+    "aiSummary": "✨ Andrey Boreyko, Akiko Suwanai & NSO",
+    "description": "《一千零一夜》博雷科、諏訪內晶子與NSO"
   },
   {
     "id": "opentix-2051212395088396288",
