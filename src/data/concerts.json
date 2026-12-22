@@ -272,29 +272,29 @@
     "description": "2026 陳品任低音提琴獨奏會"
   },
   {
-    "id": "opentix-2074101653195931649",
-    "title": "富邦世紀音樂盛宴：NSO歲末饗宴《璀璨維也納》",
+    "id": "opentix-2073781841937625089",
+    "title": "力晶2027藝文饗宴－NSO黃俊文與好朋友們《舞韻世代》",
     "organizer": "國家表演藝術中心國家交響樂團",
     "source": "opentix",
     "performers": [
       "NSO",
-      "NSO歲末",
-      "法蘭西群星璀璨維也納"
+      "黃俊文與好朋友們",
+      "NSO四十週年系列"
     ],
     "category": "交響樂",
     "dates": [
       {
-        "datetime": "2026-12-31T11:30:00+00:00",
+        "datetime": "2027-01-07T11:30:00+00:00",
         "venue": "國家音樂廳",
         "city": "台北",
         "status": "on_sale"
       }
     ],
-    "posterUrl": "https://s3.resource.opentix.life/upload/program/1794905322901buKDRN50hM.png",
-    "ticketUrl": "https://www.opentix.life/event/2074101653195931649",
-    "priceRange": "NT$ 500 - 5,200",
-    "aiSummary": "✨ Fubon Century Music Feast - NSO New Year’s Eve Concert 2",
-    "description": "富邦世紀音樂盛宴：NSO歲末饗宴《璀璨維也納》"
+    "posterUrl": "https://s3.resource.opentix.life/upload/program/17960307621546RJB6BjywM.jpeg",
+    "ticketUrl": "https://www.opentix.life/event/2073781841937625089",
+    "priceRange": "NT$ 400 - 3,000",
+    "aiSummary": "✨ Powerchip 2027 Classic Series - NSO Paul Huang & Friends - Dancing Through Centuries",
+    "description": "力晶2027藝文饗宴－NSO黃俊文與好朋友們《舞韻世代》"
   },
   {
     "id": "opentix-2068970591988879361",
@@ -420,31 +420,6 @@
     "description": "2027風動室內樂團《無限》電影配樂音樂會"
   },
   {
-    "id": "opentix-2074384200694501377",
-    "title": "力晶2027藝文饗宴－NSO黃俊文與好朋友們《傳承．蕭斯塔科維契透視》",
-    "organizer": "國家表演藝術中心國家交響樂團",
-    "source": "opentix",
-    "performers": [
-      "NSO",
-      "黃俊文與好朋友們",
-      "NSO四十週年系列"
-    ],
-    "category": "交響樂",
-    "dates": [
-      {
-        "datetime": "2027-01-09T11:30:00+00:00",
-        "venue": "國家音樂廳",
-        "city": "台北",
-        "status": "on_sale"
-      }
-    ],
-    "posterUrl": "https://s3.resource.opentix.life/upload/program/17963535750978DMxykn3Gt.jpeg",
-    "ticketUrl": "https://www.opentix.life/event/2074384200694501377",
-    "priceRange": "NT$ 400 - 3,000",
-    "aiSummary": "✨ Powerchip 2027 Classic Series - NSO Paul Huang & Friends - Shostakovich Perspectives",
-    "description": "力晶2027藝文饗宴－NSO黃俊文與好朋友們《傳承．蕭斯塔科維契透視》"
-  },
-  {
     "id": "opentix-2013173153050226689",
     "title": "屏東演藝廳《沙龍音樂會》",
     "organizer": "屏東縣政府",
@@ -479,6 +454,31 @@
     "priceRange": "NT$ 50",
     "aiSummary": "⭐️ 屏東縣政府 精選呈獻",
     "description": "屏東演藝廳《沙龍音樂會》"
+  },
+  {
+    "id": "opentix-2074385131019624448",
+    "title": "力晶2027藝文饗宴－NSO黃俊文與好朋友們《浪漫迴廊》",
+    "organizer": "國家表演藝術中心國家交響樂團",
+    "source": "opentix",
+    "performers": [
+      "NSO",
+      "黃俊文與好朋友們",
+      "NSO四十週年系列"
+    ],
+    "category": "交響樂",
+    "dates": [
+      {
+        "datetime": "2027-01-10T07:00:00+00:00",
+        "venue": "國家音樂廳",
+        "city": "台北",
+        "status": "on_sale"
+      }
+    ],
+    "posterUrl": "https://s3.resource.opentix.life/upload/program/1796030800033PB6RrAlzw1.jpeg",
+    "ticketUrl": "https://www.opentix.life/event/2074385131019624448",
+    "priceRange": "NT$ 400 - 3,000",
+    "aiSummary": "✨ Powerchip 2027 Classic Series - NSO Paul Huang & Friends - Romantic Passages",
+    "description": "力晶2027藝文饗宴－NSO黃俊文與好朋友們《浪漫迴廊》"
   },
   {
     "id": "opentix-2072957490703167489",
