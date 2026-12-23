@@ -247,6 +247,31 @@
     "description": "【2026 TSO 室內沙龍】交織的語言：歐洲室內樂的對話"
   },
   {
+    "id": "opentix-2072648619043909632",
+    "title": "富邦世紀音樂盛宴：NSO歲末饗宴《法蘭西群星》",
+    "organizer": "國家表演藝術中心國家交響樂團",
+    "source": "opentix",
+    "performers": [
+      "NSO",
+      "NSO歲末",
+      "法蘭西群星璀璨維也納"
+    ],
+    "category": "交響樂",
+    "dates": [
+      {
+        "datetime": "2026-12-30T11:30:00+00:00",
+        "venue": "國家音樂廳",
+        "city": "台北",
+        "status": "on_sale"
+      }
+    ],
+    "posterUrl": "https://s3.resource.opentix.life/upload/program/1794905288617ZTQtqb2Mae.png",
+    "ticketUrl": "https://www.opentix.life/event/2072648619043909632",
+    "priceRange": "NT$ 500 - 5,200",
+    "aiSummary": "✨ Fubon Century Music Feast - NSO New Year’s Eve Concert 1",
+    "description": "富邦世紀音樂盛宴：NSO歲末饗宴《法蘭西群星》"
+  },
+  {
     "id": "opentix-2072980781115437057",
     "title": "2026 陳品任低音提琴獨奏會",
     "organizer": "陳品任",
@@ -479,29 +504,6 @@
     "priceRange": "NT$ 400 - 3,000",
     "aiSummary": "✨ Powerchip 2027 Classic Series - NSO Paul Huang & Friends - Romantic Passages",
     "description": "力晶2027藝文饗宴－NSO黃俊文與好朋友們《浪漫迴廊》"
-  },
-  {
-    "id": "opentix-2072957490703167489",
-    "title": "《一千零一夜》博雷科、諏訪內晶子與NSO",
-    "organizer": "國家表演藝術中心國家交響樂團 衛武營國家藝術文化中心",
-    "source": "opentix",
-    "performers": [
-      "NSO"
-    ],
-    "category": "交響樂",
-    "dates": [
-      {
-        "datetime": "2027-02-25T11:30:00+00:00",
-        "venue": "國家音樂廳",
-        "city": "台北",
-        "status": "on_sale"
-      }
-    ],
-    "posterUrl": "https://s3.resource.opentix.life/upload/program/1783411671324yTha2g97qa.jpeg",
-    "ticketUrl": "https://www.opentix.life/event/2072957490703167489",
-    "priceRange": "NT$ 500 - 3,600",
-    "aiSummary": "✨ Andrey Boreyko, Akiko Suwanai & NSO",
-    "description": "《一千零一夜》博雷科、諏訪內晶子與NSO"
   },
   {
     "id": "opentix-2051212395088396288",
