@@ -297,31 +297,6 @@
     "description": "2026 陳品任低音提琴獨奏會"
   },
   {
-    "id": "opentix-2073781841937625089",
-    "title": "力晶2027藝文饗宴－NSO黃俊文與好朋友們《舞韻世代》",
-    "organizer": "國家表演藝術中心國家交響樂團",
-    "source": "opentix",
-    "performers": [
-      "NSO",
-      "黃俊文與好朋友們",
-      "NSO四十週年系列"
-    ],
-    "category": "交響樂",
-    "dates": [
-      {
-        "datetime": "2027-01-07T11:30:00+00:00",
-        "venue": "國家音樂廳",
-        "city": "台北",
-        "status": "on_sale"
-      }
-    ],
-    "posterUrl": "https://s3.resource.opentix.life/upload/program/17960307621546RJB6BjywM.jpeg",
-    "ticketUrl": "https://www.opentix.life/event/2073781841937625089",
-    "priceRange": "NT$ 400 - 3,000",
-    "aiSummary": "✨ Powerchip 2027 Classic Series - NSO Paul Huang & Friends - Dancing Through Centuries",
-    "description": "力晶2027藝文饗宴－NSO黃俊文與好朋友們《舞韻世代》"
-  },
-  {
     "id": "opentix-2068970591988879361",
     "title": "2027風動室內樂團《無限》ACG交響音樂會",
     "organizer": "花格子藝術有限公司 風動室內樂團",
@@ -504,6 +479,29 @@
     "priceRange": "NT$ 50",
     "aiSummary": "⭐️ 屏東縣政府 精選呈獻",
     "description": "屏東演藝廳《沙龍音樂會》"
+  },
+  {
+    "id": "opentix-2072957490703167489",
+    "title": "《一千零一夜》博雷科、諏訪內晶子與NSO",
+    "organizer": "國家表演藝術中心國家交響樂團 衛武營國家藝術文化中心",
+    "source": "opentix",
+    "performers": [
+      "NSO"
+    ],
+    "category": "交響樂",
+    "dates": [
+      {
+        "datetime": "2027-02-25T11:30:00+00:00",
+        "venue": "國家音樂廳",
+        "city": "台北",
+        "status": "on_sale"
+      }
+    ],
+    "posterUrl": "https://s3.resource.opentix.life/upload/program/1783411671324yTha2g97qa.jpeg",
+    "ticketUrl": "https://www.opentix.life/event/2072957490703167489",
+    "priceRange": "NT$ 500 - 3,600",
+    "aiSummary": "✨ Andrey Boreyko, Akiko Suwanai & NSO",
+    "description": "《一千零一夜》博雷科、諏訪內晶子與NSO"
   },
   {
     "id": "opentix-2051212395088396288",
