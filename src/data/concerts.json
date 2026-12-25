@@ -92,31 +92,6 @@
     "description": "MNA 牛耳藝術官方主辦頂尖音樂盛事 — &quot;𝘼𝙩𝙩𝙖𝙘𝙠 𝙤𝙣 𝙏𝙞𝙩𝙖𝙣&quot; -𝘽𝙚𝙮𝙤𝙣𝙙 𝙩𝙝𝙚 𝙒𝙖𝙡𝙡𝙨 𝙒𝙤𝙧𝙡𝙙 𝙏𝙤𝙪𝙧-，更多巡演場次與節目細節請參閱官方詳情。"
   },
   {
-    "id": "opentix-2030929112406941697",
-    "title": "【2026 TSO 室內沙龍】中聲紀事",
-    "organizer": "臺北市立交響樂團",
-    "source": "opentix",
-    "performers": [
-      "室內沙龍",
-      "中提琴",
-      "TSO"
-    ],
-    "category": "室內樂",
-    "dates": [
-      {
-        "datetime": "2026-12-25T11:30:00+00:00",
-        "venue": "國家兩廳院演奏廳",
-        "city": "台北",
-        "status": "on_sale"
-      }
-    ],
-    "posterUrl": "https://s3.resource.opentix.life/upload/program/1796355437141mmvB746qoN.jpeg",
-    "ticketUrl": "https://www.opentix.life/event/2030929112406941697",
-    "priceRange": "NT$ 200 - 500",
-    "aiSummary": "✨ Viola Chamber Concert",
-    "description": "【2026 TSO 室內沙龍】中聲紀事"
-  },
-  {
     "id": "opentix-2032017897215483905",
     "title": "《聲之響宴:宮崎駿動畫音樂會》",
     "organizer": "聲動室內樂團",
@@ -297,6 +272,56 @@
     "description": "2026 陳品任低音提琴獨奏會"
   },
   {
+    "id": "opentix-2074101653195931649",
+    "title": "富邦世紀音樂盛宴：NSO歲末饗宴《璀璨維也納》",
+    "organizer": "國家表演藝術中心國家交響樂團",
+    "source": "opentix",
+    "performers": [
+      "NSO",
+      "NSO歲末",
+      "法蘭西群星璀璨維也納"
+    ],
+    "category": "交響樂",
+    "dates": [
+      {
+        "datetime": "2026-12-31T11:30:00+00:00",
+        "venue": "國家音樂廳",
+        "city": "台北",
+        "status": "on_sale"
+      }
+    ],
+    "posterUrl": "https://s3.resource.opentix.life/upload/program/1794905322901buKDRN50hM.png",
+    "ticketUrl": "https://www.opentix.life/event/2074101653195931649",
+    "priceRange": "NT$ 500 - 5,200",
+    "aiSummary": "✨ Fubon Century Music Feast - NSO New Year’s Eve Concert 2",
+    "description": "富邦世紀音樂盛宴：NSO歲末饗宴《璀璨維也納》"
+  },
+  {
+    "id": "opentix-2073781841937625089",
+    "title": "力晶2027藝文饗宴－NSO黃俊文與好朋友們《舞韻世代》",
+    "organizer": "國家表演藝術中心國家交響樂團",
+    "source": "opentix",
+    "performers": [
+      "NSO",
+      "黃俊文與好朋友們",
+      "NSO四十週年系列"
+    ],
+    "category": "交響樂",
+    "dates": [
+      {
+        "datetime": "2027-01-07T11:30:00+00:00",
+        "venue": "國家音樂廳",
+        "city": "台北",
+        "status": "on_sale"
+      }
+    ],
+    "posterUrl": "https://s3.resource.opentix.life/upload/program/17960307621546RJB6BjywM.jpeg",
+    "ticketUrl": "https://www.opentix.life/event/2073781841937625089",
+    "priceRange": "NT$ 400 - 3,000",
+    "aiSummary": "✨ Powerchip 2027 Classic Series - NSO Paul Huang & Friends - Dancing Through Centuries",
+    "description": "力晶2027藝文饗宴－NSO黃俊文與好朋友們《舞韻世代》"
+  },
+  {
     "id": "opentix-2068970591988879361",
     "title": "2027風動室內樂團《無限》ACG交響音樂會",
     "organizer": "花格子藝術有限公司 風動室內樂團",
@@ -418,31 +443,6 @@
     "priceRange": "NT$ 800 - 2,200",
     "aiSummary": "⭐️ 花格子藝術有限公司 風動室內樂團 精選呈獻",
     "description": "2027風動室內樂團《無限》電影配樂音樂會"
-  },
-  {
-    "id": "opentix-2074384200694501377",
-    "title": "力晶2027藝文饗宴－NSO黃俊文與好朋友們《傳承．蕭斯塔科維契透視》",
-    "organizer": "國家表演藝術中心國家交響樂團",
-    "source": "opentix",
-    "performers": [
-      "NSO",
-      "黃俊文與好朋友們",
-      "NSO四十週年系列"
-    ],
-    "category": "交響樂",
-    "dates": [
-      {
-        "datetime": "2027-01-09T11:30:00+00:00",
-        "venue": "國家音樂廳",
-        "city": "台北",
-        "status": "on_sale"
-      }
-    ],
-    "posterUrl": "https://s3.resource.opentix.life/upload/program/17963535750978DMxykn3Gt.jpeg",
-    "ticketUrl": "https://www.opentix.life/event/2074384200694501377",
-    "priceRange": "NT$ 400 - 3,000",
-    "aiSummary": "✨ Powerchip 2027 Classic Series - NSO Paul Huang & Friends - Shostakovich Perspectives",
-    "description": "力晶2027藝文饗宴－NSO黃俊文與好朋友們《傳承．蕭斯塔科維契透視》"
   },
   {
     "id": "opentix-2013173153050226689",
