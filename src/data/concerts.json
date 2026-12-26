@@ -92,56 +92,6 @@
     "description": "MNA 牛耳藝術官方主辦頂尖音樂盛事 — &quot;𝘼𝙩𝙩𝙖𝙘𝙠 𝙤𝙣 𝙏𝙞𝙩𝙖𝙣&quot; -𝘽𝙚𝙮𝙤𝙣𝙙 𝙩𝙝𝙚 𝙒𝙖𝙡𝙡𝙨 𝙒𝙤𝙧𝙡𝙙 𝙏𝙤𝙪𝙧-，更多巡演場次與節目細節請參閱官方詳情。"
   },
   {
-    "id": "opentix-2032017897215483905",
-    "title": "《聲之響宴:宮崎駿動畫音樂會》",
-    "organizer": "聲動室內樂團",
-    "source": "opentix",
-    "performers": [
-      "宮崎駿",
-      "薩克斯風五重奏",
-      "千與千尋"
-    ],
-    "category": "室內樂",
-    "dates": [
-      {
-        "datetime": "2026-12-26T06:30:00+00:00",
-        "venue": "高雄市文化中心至善廳",
-        "city": "高雄",
-        "status": "on_sale"
-      }
-    ],
-    "posterUrl": "https://s3.resource.opentix.life/upload/program/1773305666573HMPHk2x1Ym.png",
-    "ticketUrl": "https://www.opentix.life/event/2032017897215483905",
-    "priceRange": "NT$ 800 - 1,200",
-    "aiSummary": "✨ \"Feast of Sound: Hayao Miyazaki Animation Concert\"",
-    "description": "《聲之響宴:宮崎駿動畫音樂會》"
-  },
-  {
-    "id": "opentix-2032303556119486465",
-    "title": "《聲動漫:ACG音樂祭》",
-    "organizer": "聲動室內樂團",
-    "source": "opentix",
-    "performers": [
-      "動漫",
-      "ACG",
-      "航海王"
-    ],
-    "category": "室內樂",
-    "dates": [
-      {
-        "datetime": "2026-12-26T11:00:00+00:00",
-        "venue": "高雄市文化中心至善廳",
-        "city": "高雄",
-        "status": "on_sale"
-      }
-    ],
-    "posterUrl": "https://s3.resource.opentix.life/upload/program/1773373817347qVFMATLJ3L.png",
-    "ticketUrl": "https://www.opentix.life/event/2032303556119486465",
-    "priceRange": "NT$ 800 - 1,200",
-    "aiSummary": "✨ Anisonic Anime: ACG Music Festival",
-    "description": "《聲動漫:ACG音樂祭》"
-  },
-  {
     "id": "opentix-2037052180295278593",
     "title": "十方樂集30週年特別企劃：系列音樂會&講座",
     "organizer": "十方樂集有限公司",
@@ -445,6 +395,31 @@
     "description": "2027風動室內樂團《無限》電影配樂音樂會"
   },
   {
+    "id": "opentix-2074384200694501377",
+    "title": "力晶2027藝文饗宴－NSO黃俊文與好朋友們《傳承．蕭斯塔科維契透視》",
+    "organizer": "國家表演藝術中心國家交響樂團",
+    "source": "opentix",
+    "performers": [
+      "NSO",
+      "黃俊文與好朋友們",
+      "NSO四十週年系列"
+    ],
+    "category": "交響樂",
+    "dates": [
+      {
+        "datetime": "2027-01-09T11:30:00+00:00",
+        "venue": "國家音樂廳",
+        "city": "台北",
+        "status": "on_sale"
+      }
+    ],
+    "posterUrl": "https://s3.resource.opentix.life/upload/program/17963535750978DMxykn3Gt.jpeg",
+    "ticketUrl": "https://www.opentix.life/event/2074384200694501377",
+    "priceRange": "NT$ 400 - 3,000",
+    "aiSummary": "✨ Powerchip 2027 Classic Series - NSO Paul Huang & Friends - Shostakovich Perspectives",
+    "description": "力晶2027藝文饗宴－NSO黃俊文與好朋友們《傳承．蕭斯塔科維契透視》"
+  },
+  {
     "id": "opentix-2013173153050226689",
     "title": "屏東演藝廳《沙龍音樂會》",
     "organizer": "屏東縣政府",
@@ -479,6 +454,31 @@
     "priceRange": "NT$ 50",
     "aiSummary": "⭐️ 屏東縣政府 精選呈獻",
     "description": "屏東演藝廳《沙龍音樂會》"
+  },
+  {
+    "id": "opentix-2074385131019624448",
+    "title": "力晶2027藝文饗宴－NSO黃俊文與好朋友們《浪漫迴廊》",
+    "organizer": "國家表演藝術中心國家交響樂團",
+    "source": "opentix",
+    "performers": [
+      "NSO",
+      "黃俊文與好朋友們",
+      "NSO四十週年系列"
+    ],
+    "category": "交響樂",
+    "dates": [
+      {
+        "datetime": "2027-01-10T07:00:00+00:00",
+        "venue": "國家音樂廳",
+        "city": "台北",
+        "status": "on_sale"
+      }
+    ],
+    "posterUrl": "https://s3.resource.opentix.life/upload/program/1796030800033PB6RrAlzw1.jpeg",
+    "ticketUrl": "https://www.opentix.life/event/2074385131019624448",
+    "priceRange": "NT$ 400 - 3,000",
+    "aiSummary": "✨ Powerchip 2027 Classic Series - NSO Paul Huang & Friends - Romantic Passages",
+    "description": "力晶2027藝文饗宴－NSO黃俊文與好朋友們《浪漫迴廊》"
   },
   {
     "id": "opentix-2072957490703167489",
