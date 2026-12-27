@@ -92,30 +92,6 @@
     "description": "MNA 牛耳藝術官方主辦頂尖音樂盛事 — &quot;𝘼𝙩𝙩𝙖𝙘𝙠 𝙤𝙣 𝙏𝙞𝙩𝙖𝙣&quot; -𝘽𝙚𝙮𝙤𝙣𝙙 𝙩𝙝𝙚 𝙒𝙖𝙡𝙡𝙨 𝙒𝙤𝙧𝙡𝙙 𝙏𝙤𝙪𝙧-，更多巡演場次與節目細節請參閱官方詳情。"
   },
   {
-    "id": "opentix-2037052180295278593",
-    "title": "十方樂集30週年特別企劃：系列音樂會&講座",
-    "organizer": "十方樂集有限公司",
-    "source": "opentix",
-    "performers": [
-      "十方樂集",
-      "十方三十"
-    ],
-    "category": "室內樂",
-    "dates": [
-      {
-        "datetime": "2026-12-27T06:30:00+00:00",
-        "venue": "十方樂集音樂劇場",
-        "city": "台北",
-        "status": "on_sale"
-      }
-    ],
-    "posterUrl": "https://s3.resource.opentix.life/upload/program/1776744688339Ys4n82OkdI.jpeg",
-    "ticketUrl": "https://www.opentix.life/event/2037052180295278593",
-    "priceRange": "NT$ 800",
-    "aiSummary": "✨ Music Forum, 30th anniversary projects : Series Concerts & Conference",
-    "description": "十方樂集30週年特別企劃：系列音樂會&講座"
-  },
-  {
     "id": "opentix-2013099814073860097",
     "title": "狂美《宮崎駿動畫配樂II》交響音樂會-2026暖心巡演",
     "organizer": "獨秀文化有限公司 狂美交響管樂團",
@@ -502,6 +478,29 @@
     "priceRange": "NT$ 500 - 3,600",
     "aiSummary": "✨ Andrey Boreyko, Akiko Suwanai & NSO",
     "description": "《一千零一夜》博雷科、諏訪內晶子與NSO"
+  },
+  {
+    "id": "opentix-2079207431066738689",
+    "title": "NTSO波希米亞隨想",
+    "organizer": "國立臺灣交響樂團",
+    "source": "opentix",
+    "performers": [
+      "波希米亞隨想"
+    ],
+    "category": "交響樂",
+    "dates": [
+      {
+        "datetime": "2027-03-20T06:30:00+00:00",
+        "venue": "彰化縣文化局員林演藝廳表演廳",
+        "city": "彰化",
+        "status": "on_sale"
+      }
+    ],
+    "posterUrl": "https://s3.resource.opentix.life/upload/program/1784866378143o3ZT8yNRDm.jpeg",
+    "ticketUrl": "https://www.opentix.life/event/2079207431066738689",
+    "priceRange": "NT$ 100 - 800",
+    "aiSummary": "⭐️ 國立臺灣交響樂團 精選呈獻",
+    "description": "NTSO波希米亞隨想"
   },
   {
     "id": "opentix-2051212395088396288",
