@@ -104,12 +104,6 @@
     "category": "交響樂",
     "dates": [
       {
-        "datetime": "2026-12-28T11:30:00+00:00",
-        "venue": "臺北表演藝術中心 大劇院",
-        "city": "台北",
-        "status": "on_sale"
-      },
-      {
         "datetime": "2026-12-29T11:30:00+00:00",
         "venue": "臺北表演藝術中心 大劇院",
         "city": "台北",
@@ -121,31 +115,6 @@
     "priceRange": "NT$ 500 - 2,200",
     "aiSummary": "⭐️ 獨秀文化有限公司 狂美交響管樂團 精選呈獻",
     "description": "狂美《宮崎駿動畫配樂II》交響音樂會-2026暖心巡演"
-  },
-  {
-    "id": "opentix-2030931388949524481",
-    "title": "【2026 TSO 室內沙龍】交織的語言：歐洲室內樂的對話",
-    "organizer": "臺北市立交響樂團",
-    "source": "opentix",
-    "performers": [
-      "室內沙龍",
-      "弦樂",
-      "薩克斯風"
-    ],
-    "category": "室內樂",
-    "dates": [
-      {
-        "datetime": "2026-12-28T11:30:00+00:00",
-        "venue": "國家兩廳院演奏廳",
-        "city": "台北",
-        "status": "on_sale"
-      }
-    ],
-    "posterUrl": "https://s3.resource.opentix.life/upload/program/1796355482618f853CeXTa9.jpeg",
-    "ticketUrl": "https://www.opentix.life/event/2030931388949524481",
-    "priceRange": "NT$ 200 - 500",
-    "aiSummary": "✨ Chamber Concert for Strings and Saxophone",
-    "description": "【2026 TSO 室內沙龍】交織的語言：歐洲室內樂的對話"
   },
   {
     "id": "opentix-2072648619043909632",
@@ -480,27 +449,58 @@
     "description": "《一千零一夜》博雷科、諏訪內晶子與NSO"
   },
   {
-    "id": "opentix-2079207431066738689",
-    "title": "NTSO波希米亞隨想",
+    "id": "opentix-2078508164126580737",
+    "title": "NTSO吳曜宇，斯特凡．席利與國臺交",
     "organizer": "國立臺灣交響樂團",
     "source": "opentix",
     "performers": [
-      "波希米亞隨想"
+      "高雄室內合唱團",
+      "雙簧管",
+      "曾文奕"
     ],
     "category": "交響樂",
     "dates": [
       {
-        "datetime": "2027-03-20T06:30:00+00:00",
-        "venue": "彰化縣文化局員林演藝廳表演廳",
-        "city": "彰化",
+        "datetime": "2027-03-26T11:30:00+00:00",
+        "venue": "衛武營國家藝術文化中心音樂廳",
+        "city": "高雄",
         "status": "on_sale"
       }
     ],
-    "posterUrl": "https://s3.resource.opentix.life/upload/program/1784866378143o3ZT8yNRDm.jpeg",
-    "ticketUrl": "https://www.opentix.life/event/2079207431066738689",
-    "priceRange": "NT$ 100 - 800",
-    "aiSummary": "⭐️ 國立臺灣交響樂團 精選呈獻",
-    "description": "NTSO波希米亞隨想"
+    "posterUrl": "https://s3.resource.opentix.life/upload/program/1784866950182bHgW8YhI8L.jpeg",
+    "ticketUrl": "https://www.opentix.life/event/2078508164126580737",
+    "priceRange": "NT$ 100 - 1,500",
+    "aiSummary": "✨ Yao-Yu WU, Stefan Schilli & NTSO",
+    "description": "NTSO吳曜宇，斯特凡．席利與國臺交"
+  },
+  {
+    "id": "opentix-2079221127184650241",
+    "title": "NTSO芭芭拉．德拉根，劉恩廷與國臺交",
+    "organizer": "國立臺灣交響樂團",
+    "source": "opentix",
+    "performers": [
+      "芭芭拉．德拉根，劉恩廷與國臺交"
+    ],
+    "category": "交響樂",
+    "dates": [
+      {
+        "datetime": "2027-04-24T06:30:00+00:00",
+        "venue": "雲林表演廳",
+        "city": "雲林",
+        "status": "on_sale"
+      },
+      {
+        "datetime": "2027-04-25T06:30:00+00:00",
+        "venue": "國立臺灣交響樂團演奏廳",
+        "city": "台中",
+        "status": "on_sale"
+      }
+    ],
+    "posterUrl": "https://s3.resource.opentix.life/upload/program/17848679121243X2JTTxlsx.jpeg",
+    "ticketUrl": "https://www.opentix.life/event/2079221127184650241",
+    "priceRange": "NT$ 100 - 1,000",
+    "aiSummary": "✨ Barbara Dragan, En-Ting LIU & NTSO",
+    "description": "NTSO芭芭拉．德拉根，劉恩廷與國臺交"
   },
   {
     "id": "opentix-2051212395088396288",
