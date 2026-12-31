@@ -92,31 +92,6 @@
     "description": "MNA 牛耳藝術官方主辦頂尖音樂盛事 — &quot;𝘼𝙩𝙩𝙖𝙘𝙠 𝙤𝙣 𝙏𝙞𝙩𝙖𝙣&quot; -𝘽𝙚𝙮𝙤𝙣𝙙 𝙩𝙝𝙚 𝙒𝙖𝙡𝙡𝙨 𝙒𝙤𝙧𝙡𝙙 𝙏𝙤𝙪𝙧-，更多巡演場次與節目細節請參閱官方詳情。"
   },
   {
-    "id": "opentix-2072648619043909632",
-    "title": "富邦世紀音樂盛宴：NSO歲末饗宴《法蘭西群星》",
-    "organizer": "國家表演藝術中心國家交響樂團",
-    "source": "opentix",
-    "performers": [
-      "NSO",
-      "NSO歲末",
-      "法蘭西群星璀璨維也納"
-    ],
-    "category": "交響樂",
-    "dates": [
-      {
-        "datetime": "2026-12-30T11:30:00+00:00",
-        "venue": "國家音樂廳",
-        "city": "台北",
-        "status": "on_sale"
-      }
-    ],
-    "posterUrl": "https://s3.resource.opentix.life/upload/program/1794905288617ZTQtqb2Mae.png",
-    "ticketUrl": "https://www.opentix.life/event/2072648619043909632",
-    "priceRange": "NT$ 500 - 5,200",
-    "aiSummary": "✨ Fubon Century Music Feast - NSO New Year’s Eve Concert 1",
-    "description": "富邦世紀音樂盛宴：NSO歲末饗宴《法蘭西群星》"
-  },
-  {
     "id": "opentix-2072980781115437057",
     "title": "2026 陳品任低音提琴獨奏會",
     "organizer": "陳品任",
@@ -424,6 +399,29 @@
     "description": "《一千零一夜》博雷科、諏訪內晶子與NSO"
   },
   {
+    "id": "opentix-2079200061178986497",
+    "title": "NTSO大衛．胡斯與國臺交",
+    "organizer": "國立臺灣交響樂團",
+    "source": "opentix",
+    "performers": [
+      "大衛．胡斯與國臺交"
+    ],
+    "category": "交響樂",
+    "dates": [
+      {
+        "datetime": "2027-03-13T11:30:00+00:00",
+        "venue": "臺中市中山堂",
+        "city": "台中",
+        "status": "on_sale"
+      }
+    ],
+    "posterUrl": "https://s3.resource.opentix.life/upload/program/1784865263198dGQSbwqFde.jpeg",
+    "ticketUrl": "https://www.opentix.life/event/2079200061178986497",
+    "priceRange": "NT$ 100 - 1,000",
+    "aiSummary": "✨ David Hoose & NTSO",
+    "description": "NTSO大衛．胡斯與國臺交"
+  },
+  {
     "id": "opentix-2079207431066738689",
     "title": "NTSO波希米亞隨想",
     "organizer": "國立臺灣交響樂團",
@@ -445,6 +443,29 @@
     "priceRange": "NT$ 100 - 800",
     "aiSummary": "⭐️ 國立臺灣交響樂團 精選呈獻",
     "description": "NTSO波希米亞隨想"
+  },
+  {
+    "id": "opentix-2079214053353934848",
+    "title": "NTSO斯特凡．席利與國臺交室內樂音樂會",
+    "organizer": "國立臺灣交響樂團",
+    "source": "opentix",
+    "performers": [
+      "斯特凡．席利與國臺交室內樂音樂會"
+    ],
+    "category": "交響樂",
+    "dates": [
+      {
+        "datetime": "2027-03-31T11:30:00+00:00",
+        "venue": "國立臺灣交響樂團演奏廳",
+        "city": "台中",
+        "status": "on_sale"
+      }
+    ],
+    "posterUrl": "https://s3.resource.opentix.life/upload/program/1784867255977ApQ3EAZWVx.jpeg",
+    "ticketUrl": "https://www.opentix.life/event/2079214053353934848",
+    "priceRange": "NT$ 100 - 1,000",
+    "aiSummary": "✨ Stefan Schilli & NTSO Chamber Music Concert",
+    "description": "NTSO斯特凡．席利與國臺交室內樂音樂會"
   },
   {
     "id": "opentix-2051212395088396288",
@@ -472,55 +493,26 @@
     "description": "張正傑親子音樂會"
   },
   {
-    "id": "opentix-2078514533891313664",
-    "title": "NTSO貝多芬鋼琴協奏曲全集I—水藍，白建宇與國臺交",
+    "id": "opentix-2079445395087454209",
+    "title": "NTSO王雅蕙，盧易之與國臺交",
     "organizer": "國立臺灣交響樂團",
     "source": "opentix",
     "performers": [
-      "貝多芬鋼琴協奏曲全集I—水藍，白建宇與國臺交"
+      "王雅蕙，盧易之與國臺交"
     ],
     "category": "交響樂",
     "dates": [
       {
-        "datetime": "2027-06-17T11:30:00+00:00",
-        "venue": "衛武營國家藝術文化中心音樂廳",
-        "city": "高雄",
-        "status": "on_sale"
-      }
-    ],
-    "posterUrl": "https://s3.resource.opentix.life/upload/program/1784869181306nQb5RpA932.jpeg",
-    "ticketUrl": "https://www.opentix.life/event/2078514533891313664",
-    "priceRange": "NT$ 100 - 2,500",
-    "aiSummary": "✨ Lan SHUI, Kun-Woo PAIK & NTSO I",
-    "description": "NTSO貝多芬鋼琴協奏曲全集I—水藍，白建宇與國臺交"
-  },
-  {
-    "id": "opentix-2079146935256879105",
-    "title": "NTSO馬勒第五—水藍與國臺交",
-    "organizer": "國立臺灣交響樂團",
-    "source": "opentix",
-    "performers": [
-      "馬勒第五—水藍與國臺交"
-    ],
-    "category": "交響樂",
-    "dates": [
-      {
-        "datetime": "2027-06-26T06:30:00+00:00",
-        "venue": "新竹市文化局演藝廳音樂廳",
-        "city": "新竹",
-        "status": "on_sale"
-      },
-      {
-        "datetime": "2027-06-27T06:30:00+00:00",
-        "venue": "臺中國家歌劇院大劇院",
+        "datetime": "2027-05-15T06:30:00+00:00",
+        "venue": "國立臺灣交響樂團演奏廳",
         "city": "台中",
         "status": "on_sale"
       }
     ],
-    "posterUrl": "https://s3.resource.opentix.life/upload/program/1784869976132QMCJjsfsgJ.jpeg",
-    "ticketUrl": "https://www.opentix.life/event/2079146935256879105",
-    "priceRange": "NT$ 100 - 2,000",
-    "aiSummary": "✨ Mahler 5 - Lan SHUI & NTSO",
-    "description": "NTSO馬勒第五—水藍與國臺交"
+    "posterUrl": "https://s3.resource.opentix.life/upload/program/17848684226555T0oNKL1P8.jpeg",
+    "ticketUrl": "https://www.opentix.life/event/2079445395087454209",
+    "priceRange": "NT$ 100 - 1,000",
+    "aiSummary": "✨ Ya-Hui WANG, Yi-Chih LU & NTSO",
+    "description": "NTSO王雅蕙，盧易之與國臺交"
   }
 ]
