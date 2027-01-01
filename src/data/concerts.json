@@ -1,147 +1,5 @@
 [
   {
-    "id": "mna-777",
-    "title": "【MNA 牛耳藝術】Philharmonix",
-    "organizer": "MNA 牛耳藝術",
-    "source": "mna",
-    "performers": [
-      "Philharmonix"
-    ],
-    "category": "交響樂",
-    "dates": [
-      {
-        "datetime": "2026-11-25T19:30:00+00:00",
-        "venue": "國家音樂廳",
-        "city": "台北",
-        "status": "on_sale"
-      }
-    ],
-    "posterUrl": "https://www.mna.com.tw/storage/app/uploads/public/6ac/4c1/ac5/6ac4c1ac5e5bc100889652.jpg",
-    "ticketUrl": "https://ticket.mna.com.tw/UTK0102_?TYPE=0",
-    "priceRange": "詳見牛耳售票系統",
-    "aiSummary": "⭐️ MNA 牛耳藝術年度呈獻：Philharmonix",
-    "description": "MNA 牛耳藝術官方主辦頂尖音樂盛事 — Philharmonix，更多巡演場次與節目細節請參閱官方詳情。"
-  },
-  {
-    "id": "mna-778",
-    "title": "【MNA 牛耳藝術】Lang Lang Piano Recital",
-    "organizer": "MNA 牛耳藝術",
-    "source": "mna",
-    "performers": [
-      "Lang Lang Piano Recital"
-    ],
-    "category": "鋼琴獨奏",
-    "dates": [
-      {
-        "datetime": "2026-11-25T19:30:00+00:00",
-        "venue": "國家音樂廳",
-        "city": "台北",
-        "status": "on_sale"
-      }
-    ],
-    "posterUrl": "https://www.mna.com.tw/storage/app/uploads/public/6ab/e23/b58/6abe23b583c6b798387134.jpg",
-    "ticketUrl": "https://ticket.mna.com.tw/UTK0102_?TYPE=0",
-    "priceRange": "詳見牛耳售票系統",
-    "aiSummary": "⭐️ MNA 牛耳藝術年度呈獻：Lang Lang Piano Recital",
-    "description": "MNA 牛耳藝術官方主辦頂尖音樂盛事 — Lang Lang Piano Recital，更多巡演場次與節目細節請參閱官方詳情。"
-  },
-  {
-    "id": "mna-781",
-    "title": "【MNA 牛耳藝術】INTERSTELLAR LIVE",
-    "organizer": "MNA 牛耳藝術",
-    "source": "mna",
-    "performers": [
-      "INTERSTELLAR LIVE"
-    ],
-    "category": "交響樂",
-    "dates": [
-      {
-        "datetime": "2026-11-25T19:30:00+00:00",
-        "venue": "國家音樂廳",
-        "city": "台北",
-        "status": "on_sale"
-      }
-    ],
-    "posterUrl": "https://www.mna.com.tw/storage/app/uploads/public/6ab/65d/948/6ab65d94848db606525698.jpg",
-    "ticketUrl": "https://ticket.mna.com.tw/UTK0102_?TYPE=0",
-    "priceRange": "詳見牛耳售票系統",
-    "aiSummary": "⭐️ MNA 牛耳藝術年度呈獻：INTERSTELLAR LIVE",
-    "description": "MNA 牛耳藝術官方主辦頂尖音樂盛事 — INTERSTELLAR LIVE，更多巡演場次與節目細節請參閱官方詳情。"
-  },
-  {
-    "id": "mna-780",
-    "title": "【MNA 牛耳藝術】&quot;𝘼𝙩𝙩𝙖𝙘𝙠 𝙤𝙣 𝙏𝙞𝙩𝙖𝙣&quot; -𝘽𝙚𝙮𝙤𝙣𝙙 𝙩𝙝𝙚 𝙒𝙖𝙡𝙡𝙨 𝙒𝙤𝙧𝙡𝙙 𝙏𝙤𝙪𝙧-",
-    "organizer": "MNA 牛耳藝術",
-    "source": "mna",
-    "performers": [
-      "&quot;𝘼𝙩𝙩𝙖𝙘𝙠 𝙤𝙣 𝙏𝙞𝙩𝙖𝙣&quot; -𝘽𝙚𝙮𝙤𝙣𝙙 𝙩𝙝𝙚 𝙒𝙖𝙡𝙡𝙨 𝙒𝙤𝙧𝙡𝙙 𝙏𝙤𝙪𝙧-"
-    ],
-    "category": "交響樂",
-    "dates": [
-      {
-        "datetime": "2026-11-25T19:30:00+00:00",
-        "venue": "國家音樂廳",
-        "city": "台北",
-        "status": "on_sale"
-      }
-    ],
-    "posterUrl": "https://www.mna.com.tw/storage/app/uploads/public/6aa/b84/515/6aab8451550cd100674268.jpg",
-    "ticketUrl": "https://ticket.mna.com.tw/UTK0102_?TYPE=0",
-    "priceRange": "詳見牛耳售票系統",
-    "aiSummary": "⭐️ MNA 牛耳藝術年度呈獻：&quot;𝘼𝙩𝙩𝙖𝙘𝙠 𝙤𝙣 𝙏𝙞𝙩𝙖𝙣&quot; -𝘽𝙚𝙮𝙤𝙣𝙙 𝙩𝙝𝙚 𝙒𝙖𝙡𝙡𝙨 𝙒𝙤𝙧𝙡𝙙 𝙏𝙤𝙪𝙧-",
-    "description": "MNA 牛耳藝術官方主辦頂尖音樂盛事 — &quot;𝘼𝙩𝙩𝙖𝙘𝙠 𝙤𝙣 𝙏𝙞𝙩𝙖𝙣&quot; -𝘽𝙚𝙮𝙤𝙣𝙙 𝙩𝙝𝙚 𝙒𝙖𝙡𝙡𝙨 𝙒𝙤𝙧𝙡𝙙 𝙏𝙤𝙪𝙧-，更多巡演場次與節目細節請參閱官方詳情。"
-  },
-  {
-    "id": "opentix-2072980781115437057",
-    "title": "2026 陳品任低音提琴獨奏會",
-    "organizer": "陳品任",
-    "source": "opentix",
-    "performers": [
-      "鋼琴",
-      "低音提琴",
-      "吳泳糅"
-    ],
-    "category": "鋼琴獨奏",
-    "dates": [
-      {
-        "datetime": "2026-12-31T11:30:00+00:00",
-        "venue": "衛武營國家藝術文化中心表演廳",
-        "city": "高雄",
-        "status": "on_sale"
-      }
-    ],
-    "posterUrl": "https://s3.resource.opentix.life/upload/program/1783406380967YNn1haJn8D.jpeg",
-    "ticketUrl": "https://www.opentix.life/event/2072980781115437057",
-    "priceRange": "NT$ 300",
-    "aiSummary": "✨ 2026 PIN REN CHEN DOUBLE BASS RECITAL",
-    "description": "2026 陳品任低音提琴獨奏會"
-  },
-  {
-    "id": "opentix-2074101653195931649",
-    "title": "富邦世紀音樂盛宴：NSO歲末饗宴《璀璨維也納》",
-    "organizer": "國家表演藝術中心國家交響樂團",
-    "source": "opentix",
-    "performers": [
-      "NSO",
-      "NSO歲末",
-      "法蘭西群星璀璨維也納"
-    ],
-    "category": "交響樂",
-    "dates": [
-      {
-        "datetime": "2026-12-31T11:30:00+00:00",
-        "venue": "國家音樂廳",
-        "city": "台北",
-        "status": "on_sale"
-      }
-    ],
-    "posterUrl": "https://s3.resource.opentix.life/upload/program/1794905322901buKDRN50hM.png",
-    "ticketUrl": "https://www.opentix.life/event/2074101653195931649",
-    "priceRange": "NT$ 500 - 5,200",
-    "aiSummary": "✨ Fubon Century Music Feast - NSO New Year’s Eve Concert 2",
-    "description": "富邦世紀音樂盛宴：NSO歲末饗宴《璀璨維也納》"
-  },
-  {
     "id": "opentix-2073781841937625089",
     "title": "力晶2027藝文饗宴－NSO黃俊文與好朋友們《舞韻世代》",
     "organizer": "國家表演藝術中心國家交響樂團",
@@ -468,6 +326,58 @@
     "description": "NTSO斯特凡．席利與國臺交室內樂音樂會"
   },
   {
+    "id": "opentix-2079217766700015617",
+    "title": "NTSO拉赫林，莎拉．麥克爾拉維與國臺交",
+    "organizer": "國立臺灣交響樂團",
+    "source": "opentix",
+    "performers": [
+      "拉赫林，莎拉．麥克爾拉維與國臺交"
+    ],
+    "category": "交響樂",
+    "dates": [
+      {
+        "datetime": "2027-04-17T06:30:00+00:00",
+        "venue": "國立臺灣交響樂團演奏廳",
+        "city": "台中",
+        "status": "on_sale"
+      }
+    ],
+    "posterUrl": "https://s3.resource.opentix.life/upload/program/1784867546582NUOpEdEleS.jpeg",
+    "ticketUrl": "https://www.opentix.life/event/2079217766700015617",
+    "priceRange": "NT$ 100 - 1,500",
+    "aiSummary": "✨ Julian Rachlin, Sarah McElravy & NTSO",
+    "description": "NTSO拉赫林，莎拉．麥克爾拉維與國臺交"
+  },
+  {
+    "id": "opentix-2079221127184650241",
+    "title": "NTSO芭芭拉．德拉根，劉恩廷與國臺交",
+    "organizer": "國立臺灣交響樂團",
+    "source": "opentix",
+    "performers": [
+      "芭芭拉．德拉根，劉恩廷與國臺交"
+    ],
+    "category": "交響樂",
+    "dates": [
+      {
+        "datetime": "2027-04-24T06:30:00+00:00",
+        "venue": "雲林表演廳",
+        "city": "雲林",
+        "status": "on_sale"
+      },
+      {
+        "datetime": "2027-04-25T06:30:00+00:00",
+        "venue": "國立臺灣交響樂團演奏廳",
+        "city": "台中",
+        "status": "on_sale"
+      }
+    ],
+    "posterUrl": "https://s3.resource.opentix.life/upload/program/17848679121243X2JTTxlsx.jpeg",
+    "ticketUrl": "https://www.opentix.life/event/2079221127184650241",
+    "priceRange": "NT$ 100 - 1,000",
+    "aiSummary": "✨ Barbara Dragan, En-Ting LIU & NTSO",
+    "description": "NTSO芭芭拉．德拉根，劉恩廷與國臺交"
+  },
+  {
     "id": "opentix-2051212395088396288",
     "title": "張正傑親子音樂會",
     "organizer": "弦外之音團",
@@ -514,5 +424,97 @@
     "priceRange": "NT$ 100 - 1,000",
     "aiSummary": "✨ Ya-Hui WANG, Yi-Chih LU & NTSO",
     "description": "NTSO王雅蕙，盧易之與國臺交"
+  },
+  {
+    "id": "mna-777",
+    "title": "【MNA 牛耳藝術】Philharmonix",
+    "organizer": "MNA 牛耳藝術",
+    "source": "mna",
+    "performers": [
+      "Philharmonix"
+    ],
+    "category": "交響樂",
+    "dates": [
+      {
+        "datetime": "2027-11-25T19:30:00+00:00",
+        "venue": "國家音樂廳",
+        "city": "台北",
+        "status": "on_sale"
+      }
+    ],
+    "posterUrl": "https://www.mna.com.tw/storage/app/uploads/public/6ac/4c1/ac5/6ac4c1ac5e5bc100889652.jpg",
+    "ticketUrl": "https://ticket.mna.com.tw/UTK0102_?TYPE=0",
+    "priceRange": "詳見牛耳售票系統",
+    "aiSummary": "⭐️ MNA 牛耳藝術年度呈獻：Philharmonix",
+    "description": "MNA 牛耳藝術官方主辦頂尖音樂盛事 — Philharmonix，更多巡演場次與節目細節請參閱官方詳情。"
+  },
+  {
+    "id": "mna-778",
+    "title": "【MNA 牛耳藝術】Lang Lang Piano Recital",
+    "organizer": "MNA 牛耳藝術",
+    "source": "mna",
+    "performers": [
+      "Lang Lang Piano Recital"
+    ],
+    "category": "鋼琴獨奏",
+    "dates": [
+      {
+        "datetime": "2027-11-25T19:30:00+00:00",
+        "venue": "國家音樂廳",
+        "city": "台北",
+        "status": "on_sale"
+      }
+    ],
+    "posterUrl": "https://www.mna.com.tw/storage/app/uploads/public/6ab/e23/b58/6abe23b583c6b798387134.jpg",
+    "ticketUrl": "https://ticket.mna.com.tw/UTK0102_?TYPE=0",
+    "priceRange": "詳見牛耳售票系統",
+    "aiSummary": "⭐️ MNA 牛耳藝術年度呈獻：Lang Lang Piano Recital",
+    "description": "MNA 牛耳藝術官方主辦頂尖音樂盛事 — Lang Lang Piano Recital，更多巡演場次與節目細節請參閱官方詳情。"
+  },
+  {
+    "id": "mna-781",
+    "title": "【MNA 牛耳藝術】INTERSTELLAR LIVE",
+    "organizer": "MNA 牛耳藝術",
+    "source": "mna",
+    "performers": [
+      "INTERSTELLAR LIVE"
+    ],
+    "category": "交響樂",
+    "dates": [
+      {
+        "datetime": "2027-11-25T19:30:00+00:00",
+        "venue": "國家音樂廳",
+        "city": "台北",
+        "status": "on_sale"
+      }
+    ],
+    "posterUrl": "https://www.mna.com.tw/storage/app/uploads/public/6ab/65d/948/6ab65d94848db606525698.jpg",
+    "ticketUrl": "https://ticket.mna.com.tw/UTK0102_?TYPE=0",
+    "priceRange": "詳見牛耳售票系統",
+    "aiSummary": "⭐️ MNA 牛耳藝術年度呈獻：INTERSTELLAR LIVE",
+    "description": "MNA 牛耳藝術官方主辦頂尖音樂盛事 — INTERSTELLAR LIVE，更多巡演場次與節目細節請參閱官方詳情。"
+  },
+  {
+    "id": "mna-780",
+    "title": "【MNA 牛耳藝術】&quot;𝘼𝙩𝙩𝙖𝙘𝙠 𝙤𝙣 𝙏𝙞𝙩𝙖𝙣&quot; -𝘽𝙚𝙮𝙤𝙣𝙙 𝙩𝙝𝙚 𝙒𝙖𝙡𝙡𝙨 𝙒𝙤𝙧𝙡𝙙 𝙏𝙤𝙪𝙧-",
+    "organizer": "MNA 牛耳藝術",
+    "source": "mna",
+    "performers": [
+      "&quot;𝘼𝙩𝙩𝙖𝙘𝙠 𝙤𝙣 𝙏𝙞𝙩𝙖𝙣&quot; -𝘽𝙚𝙮𝙤𝙣𝙙 𝙩𝙝𝙚 𝙒𝙖𝙡𝙡𝙨 𝙒𝙤𝙧𝙡𝙙 𝙏𝙤𝙪𝙧-"
+    ],
+    "category": "交響樂",
+    "dates": [
+      {
+        "datetime": "2027-11-25T19:30:00+00:00",
+        "venue": "國家音樂廳",
+        "city": "台北",
+        "status": "on_sale"
+      }
+    ],
+    "posterUrl": "https://www.mna.com.tw/storage/app/uploads/public/6aa/b84/515/6aab8451550cd100674268.jpg",
+    "ticketUrl": "https://ticket.mna.com.tw/UTK0102_?TYPE=0",
+    "priceRange": "詳見牛耳售票系統",
+    "aiSummary": "⭐️ MNA 牛耳藝術年度呈獻：&quot;𝘼𝙩𝙩𝙖𝙘𝙠 𝙤𝙣 𝙏𝙞𝙩𝙖𝙣&quot; -𝘽𝙚𝙮𝙤𝙣𝙙 𝙩𝙝𝙚 𝙒𝙖𝙡𝙡𝙨 𝙒𝙤𝙧𝙡𝙙 𝙏𝙤𝙪𝙧-",
+    "description": "MNA 牛耳藝術官方主辦頂尖音樂盛事 — &quot;𝘼𝙩𝙩𝙖𝙘𝙠 𝙤𝙣 𝙏𝙞𝙩𝙖𝙣&quot; -𝘽𝙚𝙮𝙤𝙣𝙙 𝙩𝙝𝙚 𝙒𝙖𝙡𝙡𝙨 𝙒𝙤𝙧𝙡𝙙 𝙏𝙤𝙪𝙧-，更多巡演場次與節目細節請參閱官方詳情。"
   }
 ]
