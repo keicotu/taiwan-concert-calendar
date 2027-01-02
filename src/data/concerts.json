@@ -257,29 +257,6 @@
     "description": "《一千零一夜》博雷科、諏訪內晶子與NSO"
   },
   {
-    "id": "opentix-2079200061178986497",
-    "title": "NTSO大衛．胡斯與國臺交",
-    "organizer": "國立臺灣交響樂團",
-    "source": "opentix",
-    "performers": [
-      "大衛．胡斯與國臺交"
-    ],
-    "category": "交響樂",
-    "dates": [
-      {
-        "datetime": "2027-03-13T11:30:00+00:00",
-        "venue": "臺中市中山堂",
-        "city": "台中",
-        "status": "on_sale"
-      }
-    ],
-    "posterUrl": "https://s3.resource.opentix.life/upload/program/1784865263198dGQSbwqFde.jpeg",
-    "ticketUrl": "https://www.opentix.life/event/2079200061178986497",
-    "priceRange": "NT$ 100 - 1,000",
-    "aiSummary": "✨ David Hoose & NTSO",
-    "description": "NTSO大衛．胡斯與國臺交"
-  },
-  {
     "id": "opentix-2079207431066738689",
     "title": "NTSO波希米亞隨想",
     "organizer": "國立臺灣交響樂團",
@@ -324,29 +301,6 @@
     "priceRange": "NT$ 100 - 1,000",
     "aiSummary": "✨ Stefan Schilli & NTSO Chamber Music Concert",
     "description": "NTSO斯特凡．席利與國臺交室內樂音樂會"
-  },
-  {
-    "id": "opentix-2079217766700015617",
-    "title": "NTSO拉赫林，莎拉．麥克爾拉維與國臺交",
-    "organizer": "國立臺灣交響樂團",
-    "source": "opentix",
-    "performers": [
-      "拉赫林，莎拉．麥克爾拉維與國臺交"
-    ],
-    "category": "交響樂",
-    "dates": [
-      {
-        "datetime": "2027-04-17T06:30:00+00:00",
-        "venue": "國立臺灣交響樂團演奏廳",
-        "city": "台中",
-        "status": "on_sale"
-      }
-    ],
-    "posterUrl": "https://s3.resource.opentix.life/upload/program/1784867546582NUOpEdEleS.jpeg",
-    "ticketUrl": "https://www.opentix.life/event/2079217766700015617",
-    "priceRange": "NT$ 100 - 1,500",
-    "aiSummary": "✨ Julian Rachlin, Sarah McElravy & NTSO",
-    "description": "NTSO拉赫林，莎拉．麥克爾拉維與國臺交"
   },
   {
     "id": "opentix-2079221127184650241",
@@ -424,6 +378,52 @@
     "priceRange": "NT$ 100 - 1,000",
     "aiSummary": "✨ Ya-Hui WANG, Yi-Chih LU & NTSO",
     "description": "NTSO王雅蕙，盧易之與國臺交"
+  },
+  {
+    "id": "opentix-2079465898175578113",
+    "title": "NTSO荷西．龐斯，黃凱珉與國臺交",
+    "organizer": "國立臺灣交響樂團",
+    "source": "opentix",
+    "performers": [
+      "荷西．龐斯，黃凱珉與國臺交"
+    ],
+    "category": "交響樂",
+    "dates": [
+      {
+        "datetime": "2027-05-22T06:30:00+00:00",
+        "venue": "臺中市中山堂",
+        "city": "台中",
+        "status": "on_sale"
+      }
+    ],
+    "posterUrl": "https://s3.resource.opentix.life/upload/program/1784868671832BIUlfGCaiM.jpeg",
+    "ticketUrl": "https://www.opentix.life/event/2079465898175578113",
+    "priceRange": "NT$ 100 - 1,000",
+    "aiSummary": "✨ Josep Pons, Sirena HUANG & NTSO",
+    "description": "NTSO荷西．龐斯，黃凱珉與國臺交"
+  },
+  {
+    "id": "opentix-2079098559173386241",
+    "title": "NTSO貝多芬鋼琴協奏曲全集II—水藍，白建宇與國臺交",
+    "organizer": "國立臺灣交響樂團",
+    "source": "opentix",
+    "performers": [
+      "貝多芬鋼琴協奏曲全集II—水藍，白建宇與國臺交"
+    ],
+    "category": "交響樂",
+    "dates": [
+      {
+        "datetime": "2027-06-20T06:30:00+00:00",
+        "venue": "國家音樂廳",
+        "city": "台北",
+        "status": "on_sale"
+      }
+    ],
+    "posterUrl": "https://s3.resource.opentix.life/upload/program/1784869563419JqaizApv0f.jpeg",
+    "ticketUrl": "https://www.opentix.life/event/2079098559173386241",
+    "priceRange": "NT$ 100 - 2,500",
+    "aiSummary": "✨ Lan SHUI, Kun-Woo PAIK & NTSO II",
+    "description": "NTSO貝多芬鋼琴協奏曲全集II—水藍，白建宇與國臺交"
   },
   {
     "id": "mna-777",
